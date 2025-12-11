@@ -12,7 +12,7 @@ public class JobschedulerApplication {
 
 	public static void main(String[] args) {
 		SpringApplication.run(JobschedulerApplication.class, args);
-		System.out.println("Job Scheduler Application Started Successfully.");
+		System.out.println("Job Scheduler Application Started Successfully. ready to perform");
 	}
 
 }
